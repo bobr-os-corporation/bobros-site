@@ -3,60 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>bobrOS — Быстрая и современная Linux-система</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='34' r='22' fill='%238B5A2B' stroke='%23F78166' stroke-width='3'/%3E%3Ccircle cx='15' cy='18' r='6' fill='%236E441E'/%3E%3Ccircle cx='49' cy='18' r='6' fill='%236E441E'/%3E%3Crect x='14' y='24' width='36' height='9' rx='3' fill='%2300D2FF'/%3E%3Cellipse cx='32' cy='37' rx='5' ry='3.5' fill='%232D1A0E'/%3E%3Crect x='26.5' y='41' width='5' height='9' rx='1' fill='%23FFFFFF'/%3E%3Crect x='32.5' y='41' width='5' height='9' rx='1' fill='%23FFFFFF'/%3E%3C/svg%3E">
+    <title>bobrOS — Новогодняя версия 2027 🎄</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='34' r='22' fill='%238B5A2B' stroke='%2338BDF8' stroke-width='3'/%3E%3Cpath d='M16 20 L32 4 L48 20 Z' fill='%23E11D48'/%3E%3Ccircle cx='32' cy='4' r='4' fill='%23FFFFFF'/%3E%3Crect x='14' y='18' width='36' height='5' rx='2.5' fill='%23FFFFFF'/%3E%3Crect x='14' y='25' width='36' height='8' rx='3' fill='%2300D2FF'/%3E%3Cellipse cx='32' cy='38' rx='5' ry='3.5' fill='%232D1A0E'/%3E%3Crect x='26.5' y='42' width='5' height='9' rx='1' fill='%23FFFFFF'/%3E%3Crect x='32.5' y='42' width='5' height='9' rx='1' fill='%23FFFFFF'/%3E%3C/svg%3E">
     <style>
         :root {
-            --bg: #07090d;
-            --card: rgba(22, 27, 34, 0.65);
-            --border: rgba(255, 255, 255, 0.12);
-            --text: #e6edf3;
-            --muted: #9ba3b0;
-            --accent: #f78166;
-            --blob1: #0039a6;
-            --blob2: #d52b1e;
-            --blob3: #f78166;
-            --badge-bg: linear-gradient(to bottom, #ffffff 0%, #ffffff 33.33%, #0039a6 33.33%, #0039a6 66.66%, #d52b1e 66.66%, #d52b1e 100%);
-            --btn-bg: linear-gradient(to bottom, #ffffff 0%, #ffffff 33.33%, #0039a6 33.33%, #0039a6 66.66%, #d52b1e 66.66%, #d52b1e 100%);
-            --btn-shadow: rgba(0, 57, 166, 0.5);
-            --btn-hover-shadow: rgba(213, 43, 30, 0.8);
-            --conic: conic-gradient(from 0deg, transparent, #f78166, #0039a6, #d52b1e, transparent 60%);
+            --bg: #050a14;
+            --card: rgba(16, 28, 48, 0.65);
+            --border: rgba(186, 230, 253, 0.18);
+            --text: #f0f9ff;
+            --muted: #94a3b8;
+            --accent: #38bdf8;
+            --gold: #fbbf24;
+            --holiday-red: #e11d48;
+            --holiday-green: #10b981;
+            --blob1: #0284c7;
+            --blob2: #e11d48;
+            --blob3: #10b981;
+            --badge-bg: linear-gradient(135deg, #e11d48 0%, #fbbf24 50%, #10b981 100%);
+            --btn-bg: linear-gradient(135deg, #0284c7 0%, #38bdf8 50%, #10b981 100%);
+            --btn-shadow: rgba(56, 189, 248, 0.45);
+            --btn-hover-shadow: rgba(251, 191, 36, 0.75);
+            --conic: conic-gradient(from 0deg, transparent, #38bdf8, #fbbf24, #e11d48, #10b981, transparent 70%);
         }
 
         body.theme-kz {
             --accent: #fec50c;
             --blob1: #00afca;
             --blob2: #fec50c;
-            --blob3: #008ca3;
-            --badge-bg: linear-gradient(135deg, #00afca 0%, #008ca3 70%, #fec50c 100%);
+            --blob3: #10b981;
             --btn-bg: linear-gradient(135deg, #00afca 0%, #008ca3 65%, #d4a000 100%);
             --btn-shadow: rgba(0, 175, 202, 0.5);
             --btn-hover-shadow: rgba(254, 197, 12, 0.75);
-            --conic: conic-gradient(from 0deg, transparent, #00afca, #fec50c, #008ca3, transparent 60%);
+            --conic: conic-gradient(from 0deg, transparent, #00afca, #fec50c, #ffffff, transparent 60%);
         }
 
         body.theme-en {
-            --accent: #cf142b;
-            --blob1: #00247d;
-            --blob2: #cf142b;
-            --blob3: #ffffff;
-            --badge-bg: linear-gradient(135deg, #00247d 0%, #cf142b 50%, #00247d 100%);
-            --btn-bg: linear-gradient(135deg, #00247d 0%, #cf142b 100%);
-            --btn-shadow: rgba(0, 36, 125, 0.55);
-            --btn-hover-shadow: rgba(207, 20, 43, 0.8);
-            --conic: conic-gradient(from 0deg, transparent, #00247d, #ffffff, #cf142b, transparent 60%);
+            --accent: #f43f5e;
+            --blob1: #1d4ed8;
+            --blob2: #e11d48;
+            --blob3: #38bdf8;
+            --btn-bg: linear-gradient(135deg, #1d4ed8 0%, #e11d48 100%);
+            --btn-shadow: rgba(29, 78, 216, 0.55);
+            --btn-hover-shadow: rgba(244, 63, 94, 0.8);
+            --conic: conic-gradient(from 0deg, transparent, #1d4ed8, #ffffff, #e11d48, transparent 60%);
         }
 
         body.theme-by {
-            --accent: #d22730;
-            --blob1: #d22730;
-            --blob2: #009739;
-            --blob3: #ffffff;
-            --badge-bg: linear-gradient(to bottom, #d22730 0%, #d22730 66.66%, #009739 66.66%, #009739 100%);
-            --btn-bg: linear-gradient(to bottom, #d22730 0%, #d22730 66.66%, #009739 66.66%, #009739 100%);
-            --btn-shadow: rgba(210, 39, 48, 0.5);
-            --btn-hover-shadow: rgba(0, 151, 57, 0.75);
-            --conic: conic-gradient(from 0deg, transparent, #d22730, #ffffff, #009739, transparent 60%);
+            --accent: #10b981;
+            --blob1: #e11d48;
+            --blob2: #10b981;
+            --blob3: #fbbf24;
+            --btn-bg: linear-gradient(135deg, #e11d48 0%, #10b981 100%);
+            --btn-shadow: rgba(225, 29, 72, 0.5);
+            --btn-hover-shadow: rgba(16, 185, 129, 0.75);
+            --conic: conic-gradient(from 0deg, transparent, #e11d48, #ffffff, #10b981, transparent 60%);
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -71,7 +71,38 @@
             transition: background-color 0.4s;
         }
 
-        #xeon-canvas {
+        /* Новогодняя гирлянда сверху */
+        .garland {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 28px;
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            pointer-events: none;
+            z-index: 200;
+            overflow: hidden;
+        }
+        .bulb {
+            width: 12px;
+            height: 18px;
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            margin-top: -4px;
+            animation: twinkle 1.6s infinite alternate ease-in-out;
+        }
+        .bulb:nth-child(4n+1) { background: #ff4d6d; box-shadow: 0 4px 16px #ff4d6d; animation-delay: 0s; }
+        .bulb:nth-child(4n+2) { background: #fbbf24; box-shadow: 0 4px 16px #fbbf24; animation-delay: 0.4s; }
+        .bulb:nth-child(4n+3) { background: #38bdf8; box-shadow: 0 4px 16px #38bdf8; animation-delay: 0.8s; }
+        .bulb:nth-child(4n+4) { background: #10b981; box-shadow: 0 4px 16px #10b981; animation-delay: 1.2s; }
+
+        @keyframes twinkle {
+            0% { opacity: 0.45; transform: scale(0.9); }
+            100% { opacity: 1; transform: scale(1.15); }
+        }
+
+        #snow-canvas {
             position: fixed;
             top: 0;
             left: 0;
@@ -91,14 +122,14 @@
         .blob {
             position: absolute;
             border-radius: 50%;
-            filter: blur(95px);
-            opacity: 0.4;
+            filter: blur(100px);
+            opacity: 0.35;
             animation: floatBlob 14s infinite alternate ease-in-out;
             transition: background 0.6s;
         }
         .blob-1 { width: 420px; height: 420px; background: var(--blob1); top: -100px; left: -100px; }
         .blob-2 { width: 480px; height: 480px; background: var(--blob2); bottom: -140px; right: -100px; animation-delay: -5s; }
-        .blob-3 { width: 320px; height: 320px; background: var(--blob3); top: 45%; left: 45%; animation-delay: -9s; }
+        .blob-3 { width: 340px; height: 340px; background: var(--blob3); top: 45%; left: 45%; animation-delay: -9s; }
 
         @keyframes floatBlob {
             0% { transform: translate(0, 0) scale(1); }
@@ -108,22 +139,22 @@
 
         header {
             max-width: 1120px;
-            margin: 18px auto 0;
+            margin: 26px auto 0;
             padding: 14px 24px;
             display: flex;
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
             gap: 14px;
-            background: rgba(13, 17, 23, 0.75);
+            background: rgba(11, 20, 38, 0.78);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
             border: 1px solid var(--border);
             border-radius: 16px;
             position: sticky;
-            top: 16px;
+            top: 22px;
             z-index: 100;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
         }
         .logo {
             display: flex;
@@ -139,6 +170,16 @@
         .logo span {
             color: var(--accent);
             transition: color 0.4s;
+        }
+        .ny-tag {
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            padding: 3px 8px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, #e11d48, #fbbf24);
+            color: #fff;
+            letter-spacing: 0.5px;
         }
 
         .nav-right {
@@ -194,15 +235,7 @@
             color: #fff;
             background: rgba(255, 255, 255, 0.14);
             border-color: var(--accent);
-            box-shadow: 0 0 12px rgba(255, 255, 255, 0.15);
-        }
-
-        .flag-icon {
-            width: 22px;
-            height: 15px;
-            border-radius: 2px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.6);
-            flex-shrink: 0;
+            box-shadow: 0 0 12px rgba(56, 189, 248, 0.25);
         }
 
         .hero {
@@ -216,30 +249,32 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 28px;
+            gap: 32px;
             margin: 0 auto 22px;
         }
-        .side-flag {
-            width: 78px;
-            height: 52px;
-            border-radius: 6px;
-            box-shadow: 0 8px 25px rgba(0,0,0,0.6);
-            animation: waveFlag 3s ease-in-out infinite alternate;
+
+        /* Ёлочки по бокам (как на скриншоте) */
+        .side-tree {
+            width: 76px;
+            height: 92px;
+            filter: drop-shadow(0 6px 18px rgba(16, 185, 129, 0.45));
+            animation: swayTree 3.2s ease-in-out infinite alternate;
         }
-        .side-flag.right {
-            animation-delay: -1.5s;
+        .side-tree.right {
+            animation-delay: -1.6s;
         }
-        @keyframes waveFlag {
-            0% { transform: translateY(0) rotate(-4deg) scale(1); }
-            100% { transform: translateY(-10px) rotate(4deg) scale(1.05); }
+        @keyframes swayTree {
+            0% { transform: translateY(0) rotate(-3deg) scale(1); }
+            100% { transform: translateY(-8px) rotate(3deg) scale(1.04); }
         }
 
+        /* Маскот Бобр в новогодней шапке */
         .bobr-mascot {
-            width: 185px;
-            height: 185px;
+            width: 200px;
+            height: 200px;
             cursor: pointer;
             animation: floatBobr 3.5s ease-in-out infinite;
-            filter: drop-shadow(0 0 22px rgba(247, 129, 102, 0.5));
+            filter: drop-shadow(0 0 25px rgba(56, 189, 248, 0.55));
             transition: transform 0.2s;
         }
         .bobr-mascot:hover { transform: scale(1.08); }
@@ -250,743 +285,487 @@
             50% { transform: translateY(-14px) rotate(3deg); }
         }
         .bobr-ring {
-            transform-origin: 100px 100px;
-            animation: spinRing 7s linear infinite;
-        }
-        .bobr-teeth {
-            animation: chew 0.35s infinite alternate;
+            transform-origin: 100px 105px;
+            animation: spinRing 9s linear infinite;
         }
         @keyframes spinRing {
+            0% { transform: rotate(0deg); }
             100% { transform: rotate(360deg); }
         }
-        @keyframes chew {
-            0% { transform: translateY(0); }
-            100% { transform: translateY(-2px); }
+        .bobr-teeth {
+            animation: nibble 2.4s infinite ease-in-out;
+        }
+        @keyframes nibble {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(2px); }
         }
 
-        .badge-theme {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            background: var(--badge-bg);
-            color: #ffffff;
-            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95), 0 0 8px rgba(0, 0, 0, 0.9);
-            padding: 8px 22px;
-            border-radius: 20px;
-            font-size: 0.9rem;
-            font-weight: 800;
-            letter-spacing: 0.8px;
-            margin-bottom: 24px;
-            border: 1px solid rgba(255, 255, 255, 0.45);
-            box-shadow: 0 4px 20px var(--btn-shadow);
-            animation: pulseBadge 2s infinite alternate;
-        }
-        @keyframes pulseBadge {
-            0% { transform: scale(1); }
-            100% { transform: scale(1.04); }
+        .hero-badge {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 999px;
+            background: rgba(56, 189, 248, 0.12);
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            color: #7dd3fc;
+            font-size: 0.88rem;
+            font-weight: 700;
+            margin-bottom: 18px;
         }
 
         h1 {
-            font-size: clamp(2.1rem, 5vw, 3.6rem);
-            line-height: 1.15;
-            margin-bottom: 20px;
+            font-size: clamp(2.2rem, 5vw, 3.6rem);
             font-weight: 900;
-            color: #ffffff;
-            text-shadow: 0 4px 24px rgba(0, 0, 0, 0.6);
+            line-height: 1.15;
+            margin-bottom: 18px;
+            background: linear-gradient(135deg, #ffffff 20%, #7dd3fc 60%, #fde047 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
 
         .hero p {
-            color: var(--muted);
             font-size: 1.15rem;
+            color: var(--muted);
             max-width: 660px;
-            margin: 0 auto 36px;
+            margin: 0 auto 32px;
         }
 
-        .buttons {
+        .cta-group {
             display: flex;
-            gap: 16px;
             justify-content: center;
+            gap: 16px;
             flex-wrap: wrap;
         }
-        .btn-theme {
+
+        .btn-primary {
             position: relative;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
+            padding: 15px 32px;
+            border-radius: 14px;
+            border: none;
             background: var(--btn-bg);
             color: #ffffff;
-            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95), 0 0 8px rgba(0, 0, 0, 0.9);
-            padding: 14px 26px;
-            border-radius: 10px;
-            text-decoration: none;
+            font-size: 1.05rem;
             font-weight: 800;
-            font-size: 1rem;
-            border: 1px solid rgba(255, 255, 255, 0.45);
-            box-shadow: 0 6px 22px var(--btn-shadow);
-            transition: transform 0.2s, box-shadow 0.2s;
-            overflow: hidden;
+            cursor: pointer;
+            text-decoration: none;
+            box-shadow: 0 8px 25px var(--btn-shadow);
+            transition: transform 0.25s, box-shadow 0.25s;
         }
-        .btn-theme::before {
-            content: "";
-            position: absolute;
-            top: 0; left: -100%;
-            width: 100%; height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
-            animation: btnSweep 2.8s infinite;
-        }
-        @keyframes btnSweep {
-            0% { left: -100%; }
-            50%, 100% { left: 100%; }
-        }
-        .btn-theme:hover {
-            transform: translateY(-3px) scale(1.03);
-            box-shadow: 0 10px 30px var(--btn-hover-shadow);
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 32px var(--btn-hover-shadow);
         }
 
-        .section {
-            max-width: 1100px;
-            margin: 65px auto;
+        .btn-secondary {
+            padding: 15px 28px;
+            border-radius: 14px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border);
+            color: #fff;
+            font-size: 1.02rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background 0.2s, border-color 0.2s;
+        }
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: var(--accent);
+        }
+
+        .features {
+            max-width: 1120px;
+            margin: 0 auto 80px;
             padding: 0 20px;
-        }
-        .section h2 {
-            font-size: 2rem;
-            margin-bottom: 34px;
-            text-align: center;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 12px;
-        }
-        .grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
             gap: 22px;
-            perspective: 1000px;
         }
+
         .card {
             position: relative;
             background: var(--card);
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
-            border-radius: 14px;
-            padding: 26px;
-            overflow: hidden;
-            transform-style: preserve-3d;
-            transition: transform 0.15s ease-out, box-shadow 0.3s;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-        }
-        .card::before {
-            content: "";
-            position: absolute;
-            inset: -50%;
-            background: var(--conic);
-            animation: rotateBorder 4.5s linear infinite;
-            z-index: -2;
-        }
-        .card::after {
-            content: "";
-            position: absolute;
-            inset: 2px;
-            background: #10151d;
-            border-radius: 12px;
-            z-index: -1;
-        }
-        @keyframes rotateBorder {
-            100% { transform: rotate(360deg); }
-        }
-        .card h3 { margin-bottom: 10px; font-size: 1.2rem; }
-        .card p { color: var(--muted); font-size: 0.95rem; }
-
-        .specs-box {
-            background: rgba(16, 21, 29, 0.75);
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
             border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 30px;
-            max-width: 750px;
-            margin: 0 auto;
+            border-radius: 20px;
+            padding: 28px;
+            backdrop-filter: blur(14px);
+            overflow: hidden;
+            transition: transform 0.3s, border-color 0.3s;
         }
-        .spec-row {
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: var(--accent);
+        }
+        .card-icon {
+            font-size: 2.2rem;
+            margin-bottom: 14px;
+            display: inline-block;
+        }
+        .card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+        .card p {
+            color: var(--muted);
+            font-size: 0.96rem;
+        }
+
+        .terminal-box {
+            max-width: 760px;
+            margin: 0 auto 80px;
+            padding: 0 20px;
+        }
+        .terminal {
+            background: rgba(7, 13, 25, 0.9);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+        }
+        .terminal-header {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 10px 16px;
             display: flex;
-            justify-content: space-between;
-            padding: 13px 10px;
+            align-items: center;
+            gap: 8px;
             border-bottom: 1px solid var(--border);
-            border-radius: 8px;
-            transition: background 0.2s, transform 0.2s;
         }
-        .spec-row:hover {
-            background: rgba(255, 255, 255, 0.06);
-            transform: translateX(6px);
+        .dot { width: 12px; height: 12px; border-radius: 50%; }
+        .dot.r { background: #ff5f56; }
+        .dot.y { background: #ffbd2e; }
+        .dot.g { background: #27c93f; }
+        .terminal-title {
+            margin-left: 8px;
+            font-size: 0.82rem;
+            color: var(--muted);
+            font-family: monospace;
         }
-        .spec-row:last-child { border-bottom: none; }
-        .spec-label { color: var(--muted); }
+        .terminal-body {
+            padding: 20px;
+            font-family: "Fira Code", Consolas, monospace;
+            font-size: 0.95rem;
+            color: #e2e8f0;
+        }
+        .cmd-prompt { color: #10b981; font-weight: bold; }
+        .cmd-out { color: #7dd3fc; margin-top: 8px; display: block; }
 
         footer {
             text-align: center;
-            padding: 40px 20px;
+            padding: 32px 20px;
+            border-top: 1px solid var(--border);
             color: var(--muted);
             font-size: 0.9rem;
-            border-top: 1px solid var(--border);
-            margin-top: 80px;
-            background: rgba(7, 9, 13, 0.85);
-            backdrop-filter: blur(10px);
         }
 
-        /* Экран ограничения региона */
-        #region-lock {
-            display: none;
-            position: fixed;
-            inset: 0;
-            background: #07090d;
-            z-index: 99999;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-            text-align: center;
-        }
-        .lock-card {
-            max-width: 520px;
-            background: #10151d;
-            border: 1px solid #d52b1e;
-            border-radius: 18px;
-            padding: 40px 30px;
-            box-shadow: 0 0 50px rgba(213, 43, 30, 0.35);
-        }
-        .lock-card h2 {
-            font-size: 1.7rem;
-            margin: 18px 0 12px;
-            color: #ffffff;
-        }
-        .lock-card p {
-            color: var(--muted);
-            font-size: 1rem;
-        }
-
-        @media (max-width: 600px) {
-            .side-flag { width: 52px; height: 35px; }
-            .mascot-stage { gap: 14px; }
+        @media (max-width: 640px) {
+            .mascot-stage { gap: 12px; }
+            .side-tree { width: 54px; height: 68px; }
+            .bobr-mascot { width: 155px; height: 155px; }
         }
     </style>
 </head>
 <body>
+    <!-- Новогодняя гирлянда -->
+    <div class="garland" id="garland"></div>
 
-<!-- SVG-спрайт флагов -->
-<svg style="display:none;" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="flag-ru" viewBox="0 0 30 20">
-        <rect width="30" height="6.67" y="0" fill="#ffffff"/>
-        <rect width="30" height="6.67" y="6.67" fill="#0039a6"/>
-        <rect width="30" height="6.67" y="13.33" fill="#d52b1e"/>
-    </symbol>
+    <!-- Снегопад на фоне -->
+    <canvas id="snow-canvas"></canvas>
 
-    <symbol id="flag-kz" viewBox="0 0 36 20">
-        <rect width="36" height="20" fill="#00afca"/>
-        <!-- Орнамент слева -->
-        <path d="M2.2 1 V19 M4.2 1 V19 M1.5 3.5 H4.9 M1.5 7.5 H4.9 M1.5 12.5 H4.9 M1.5 16.5 H4.9" stroke="#fec50c" stroke-width="1.1" fill="none"/>
-        <!-- Солнце -->
-        <circle cx="19.5" cy="9.2" r="3.4" fill="#fec50c"/>
-        <g stroke="#fec50c" stroke-width="0.7">
-            <line x1="19.5" y1="3.8" x2="19.5" y2="5.1"/>
-            <line x1="19.5" y1="13.3" x2="19.5" y2="14.6"/>
-            <line x1="14.1" y1="9.2" x2="15.4" y2="9.2"/>
-            <line x1="23.6" y1="9.2" x2="24.9" y2="9.2"/>
-            <line x1="15.7" y1="5.4" x2="16.6" y2="6.3"/>
-            <line x1="22.4" y1="12.1" x2="23.3" y2="13.0"/>
-            <line x1="23.3" y1="5.4" x2="22.4" y2="6.3"/>
-            <line x1="16.6" y1="12.1" x2="15.7" y2="13.0"/>
-        </g>
-        <!-- Беркут -->
-        <path d="M13.5 14.2 Q16.5 16.2 19.5 14.8 Q22.5 16.2 25.5 14.2 Q22.5 17.5 19.5 16.4 Q16.5 17.5 13.5 14.2 Z" fill="#fec50c"/>
-    </symbol>
-
-    <symbol id="flag-en" viewBox="0 0 36 20">
-        <rect width="36" height="20" fill="#012169"/>
-        <path d="M0,0 L36,20 M36,0 L0,20" stroke="#ffffff" stroke-width="3.6"/>
-        <path d="M0,0 L36,20 M36,0 L0,20" stroke="#c8102e" stroke-width="2"/>
-        <path d="M18,0 V20 M0,10 H36" stroke="#ffffff" stroke-width="6"/>
-        <path d="M18,0 V20 M0,10 H36" stroke="#c8102e" stroke-width="3.6"/>
-    </symbol>
-
-    <symbol id="flag-by" viewBox="0 0 36 20">
-        <rect width="36" height="13.33" y="0" fill="#d22730"/>
-        <rect width="36" height="6.67" y="13.33" fill="#009739"/>
-        <rect width="5.5" height="20" x="0" y="0" fill="#ffffff"/>
-        <path d="M1.2 2 L2.75 4 L4.3 2 L2.75 0 Z M1.2 6 L2.75 8 L4.3 6 L2.75 4 Z M1.2 10 L2.75 12 L4.3 10 L2.75 8 Z M1.2 14 L2.75 16 L4.3 14 L2.75 12 Z M1.2 18 L2.75 20 L4.3 18 L2.75 16 Z" fill="#d22730"/>
-    </symbol>
-</svg>
-
-<!-- Заглушка при доступе из неподдерживаемого региона -->
-<div id="region-lock">
-    <div class="lock-card">
-        <svg width="96" height="96" viewBox="0 0 64 64" fill="none">
-            <circle cx="32" cy="34" r="22" fill="#5c3d24" stroke="#d52b1e" stroke-width="2.5"/>
-            <circle cx="15" cy="18" r="6" fill="#472e19"/>
-            <circle cx="49" cy="18" r="6" fill="#472e19"/>
-            <rect x="14" y="24" width="36" height="9" rx="3" fill="#2a2f38" stroke="#555"/>
-            <ellipse cx="32" cy="37" rx="5" ry="3.5" fill="#1e1410"/>
-            <rect x="26.5" y="41" width="5" height="9" rx="1" fill="#cccccc"/>
-            <rect x="32.5" y="41" width="5" height="9" rx="1" fill="#cccccc"/>
-        </svg>
-        <h2>Извините, bobrOS не поддерживается в вашей стране</h2>
-        <p>Доступ к загрузке и материалам проекта ограничен для вашего региона.</p>
-    </div>
-</div>
-
-<div class="ambient-blobs">
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-    <div class="blob blob-3"></div>
-</div>
-
-<canvas id="xeon-canvas"></canvas>
-
-<header>
-    <div class="logo" onclick="spawnBoom(window.innerWidth / 2, 90)">
-        <svg width="34" height="34" viewBox="0 0 64 64" fill="none">
-            <circle cx="32" cy="34" r="22" fill="#8B5A2B" stroke="var(--accent)" stroke-width="3"/>
-            <circle cx="15" cy="18" r="6" fill="#6E441E"/>
-            <circle cx="49" cy="18" r="6" fill="#6E441E"/>
-            <circle cx="24" cy="28" r="3.5" fill="#00FF88"/>
-            <circle cx="40" cy="28" r="3.5" fill="#00FF88"/>
-            <ellipse cx="32" cy="36" rx="5" ry="3.5" fill="#2D1A0E"/>
-            <rect x="27" y="40" width="4.5" height="8" rx="1" fill="#FFFFFF"/>
-            <rect x="32.5" y="40" width="4.5" height="8" rx="1" fill="#FFFFFF"/>
-        </svg>
-        <div>bobr<span>OS</span></div>
-        <svg class="flag-icon dynamic-flag"><use href="#flag-ru"/></svg>
+    <!-- Праздничное свечение -->
+    <div class="ambient-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
     </div>
 
-    <div class="nav-right">
-        <nav>
-            <a href="https://github.com/M1ZZL1/bobr-os-team/releases/tag/v1.0" data-i18n="nav_features">Особенности</a>
-            <a href="https://github.com/M1ZZL1/bobr-os-team/releases/tag/v1.0" data-i18n="nav_specs">Требования</a>
-            <a href="https://github.com/M1ZZL1/bobr-os-team/releases/tag/v1.0" data-i18n="nav_download">Скачать</a>
-        </nav>
-
-        <div class="lang-switcher">
-            <button class="lang-btn active" data-lang="ru" onclick="setLang('ru')">
-                <svg class="flag-icon"><use href="#flag-ru"/></svg> РУС
-            </button>
-            <button class="lang-btn" data-lang="kz" onclick="setLang('kz')">
-                <svg class="flag-icon"><use href="#flag-kz"/></svg> ҚАЗ
-            </button>
-            <button class="lang-btn" data-lang="en" onclick="setLang('en')">
-                <svg class="flag-icon"><use href="#flag-en"/></svg> ENG
-            </button>
-            <button class="lang-btn" data-lang="by" onclick="setLang('by')">
-                <svg class="flag-icon"><use href="#flag-by"/></svg> БЕЛ
-            </button>
+    <header>
+        <div class="logo" onclick="burstSnow()">
+            🎄 bobr<span>OS</span>
+            <span class="ny-tag">2027 NY Edition</span>
         </div>
-    </div>
-</header>
-
-<section class="hero">
-    <div class="mascot-stage">
-        <svg class="side-flag left dynamic-flag"><use href="#flag-ru"/></svg>
-
-        <div class="bobr-mascot" id="mascot" title="Кликни на бобра!">
-            <svg viewBox="0 0 200 200" width="100%" height="100%">
-                <circle class="bobr-ring" cx="100" cy="100" r="84" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="16 8 4 8" opacity="0.85"/>
-
-                <ellipse cx="148" cy="138" rx="28" ry="18" transform="rotate(-25 148 138)" fill="#2d2926" stroke="#1a1715" stroke-width="3"/>
-                <path d="M132 130 L162 144 M138 123 L166 136 M128 138 L155 151" stroke="#47413d" stroke-width="2"/>
-
-                <circle cx="62" cy="60" r="14" fill="#5c331c" stroke="#381d0e" stroke-width="3"/>
-                <circle cx="138" cy="60" r="14" fill="#5c331c" stroke="#381d0e" stroke-width="3"/>
-
-                <circle cx="100" cy="100" r="52" fill="#7a4628" stroke="#4e2b18" stroke-width="3"/>
-                <circle cx="84" cy="104" r="15" fill="#c98e68"/>
-                <circle cx="116" cy="104" r="15" fill="#c98e68"/>
-
-                <g class="bobr-teeth">
-                    <rect x="91" y="112" width="8" height="14" rx="2" fill="#ffffff" stroke="#ccc" stroke-width="1"/>
-                    <rect x="101" y="112" width="8" height="14" rx="2" fill="#ffffff" stroke="#ccc" stroke-width="1"/>
-                </g>
-
-                <ellipse cx="100" cy="96" rx="10" ry="7" fill="#1e1410"/>
-                <ellipse cx="97" cy="94" rx="3" ry="2" fill="#ffffff" opacity="0.7"/>
-
-                <path d="M58 76 L142 76 L136 92 L105 92 L100 86 L95 92 L64 92 Z" fill="var(--accent)" stroke="#0d1117" stroke-width="3"/>
-                <line x1="68" y1="80" x2="88" y2="88" stroke="#ffffff" stroke-width="2" opacity="0.8"/>
-                <line x1="112" y1="80" x2="130" y2="88" stroke="#ffffff" stroke-width="2" opacity="0.8"/>
-
-                <!-- Флаг в лапах бобра -->
-                <g transform="translate(68, 130) rotate(-4)">
-                    <rect x="-2" y="-2" width="68" height="44" rx="4" fill="#0d1117" opacity="0.75"/>
-                    <svg x="0" y="0" width="64" height="40" class="dynamic-flag"><use href="#flag-ru"/></svg>
-                </g>
-            </svg>
+        <div class="nav-right">
+            <nav>
+                <a href="#features" data-i18n="nav_features">Подарки</a>
+                <a href="#terminal" data-i18n="nav_terminal">Терминал</a>
+                <a href="#download" data-i18n="nav_download">Скачать ISO</a>
+            </nav>
+            <div class="lang-switcher">
+                <button class="lang-btn active" onclick="setLang('ru', this)">RU</button>
+                <button class="lang-btn" onclick="setLang('kz', this)">KZ</button>
+                <button class="lang-btn" onclick="setLang('by', this)">BY</button>
+                <button class="lang-btn" onclick="setLang('en', this)">EN</button>
+            </div>
         </div>
+    </header>
 
-        <svg class="side-flag right dynamic-flag"><use href="#flag-ru"/></svg>
-    </div>
+    <main>
+        <section class="hero">
+            <div class="mascot-stage">
+                <!-- Левая ёлочка -->
+                <svg class="side-tree left" viewBox="0 0 80 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="34" y="80" width="12" height="16" rx="2" fill="#78350F"/>
+                    <polygon points="40,8 14,42 66,42" fill="#059669"/>
+                    <polygon points="40,26 10,62 70,62" fill="#10B981"/>
+                    <polygon points="40,46 6,82 74,82" fill="#34D399"/>
+                    <polygon points="40,2 43,9 50,9 44,14 46,21 40,17 34,21 36,14 30,9 37,9" fill="#FBBF24"/>
+                    <circle cx="30" cy="36" r="3" fill="#F43F5E"/>
+                    <circle cx="50" cy="52" r="3.5" fill="#FBBF24"/>
+                    <circle cx="26" cy="70" r="3.5" fill="#38BDF8"/>
+                    <circle cx="54" cy="72" r="3" fill="#F43F5E"/>
+                </svg>
 
-    <div class="badge-theme">
-        <svg class="flag-icon dynamic-flag"><use href="#flag-ru"/></svg>
-        <span data-i18n="badge">РУССКАЯ НОРМАЛЬНАЯ СИСТЕМА</span>
-    </div>
+                <!-- Новогодний Бобр -->
+                <svg class="bobr-mascot" onclick="burstSnow()" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <circle class="bobr-ring" cx="100" cy="105" r="84" fill="none" stroke="url(#nyRing)" stroke-width="4" stroke-dasharray="14 10"/>
+                    <defs>
+                        <linearGradient id="nyRing" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#38BDF8"/>
+                            <stop offset="50%" stop-color="#FBBF24"/>
+                            <stop offset="100%" stop-color="#E11D48"/>
+                        </linearGradient>
+                    </defs>
+                    <!-- Уши -->
+                    <circle cx="56" cy="66" r="16" fill="#6E441E"/>
+                    <circle cx="144" cy="66" r="16" fill="#6E441E"/>
+                    <!-- Голова -->
+                    <circle cx="100" cy="110" r="56" fill="#8B5A2B" stroke="#38BDF8" stroke-width="3"/>
+                    <!-- Новогодний колпак -->
+                    <path d="M54 74 Q100 10 152 68 Z" fill="#E11D48"/>
+                    <path d="M148 64 Q166 78 162 94 L142 84 Z" fill="#E11D48"/>
+                    <circle cx="162" cy="95" r="10" fill="#FFFFFF"/>
+                    <rect x="48" y="66" width="104" height="16" rx="8" fill="#FFFFFF"/>
+                    <!-- Кибер-визор -->
+                    <rect x="56" y="88" width="88" height="22" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5"/>
+                    <rect x="62" y="93" width="76" height="12" rx="5" fill="#00D2FF" opacity="0.85"/>
+                    <!-- Нос и щёки -->
+                    <ellipse cx="100" cy="122" rx="13" ry="9" fill="#2D1A0E"/>
+                    <circle cx="70" cy="124" r="8" fill="#F43F5E" opacity="0.45"/>
+                    <circle cx="130" cy="124" r="8" fill="#F43F5E" opacity="0.45"/>
+                    <!-- Зубы -->
+                    <g class="bobr-teeth">
+                        <rect x="87" y="133" width="11" height="19" rx="2.5" fill="#FFFFFF"/>
+                        <rect x="102" y="133" width="11" height="19" rx="2.5" fill="#FFFFFF"/>
+                    </g>
+                </svg>
 
-    <h1 data-i18n="hero_title">Операционная система, созданная для скорости и работы</h1>
-    <p data-i18n="hero_desc">bobrOS — кастомный дистрибутив без лишнего мусора, с предустановленными инструментами разработки, высокой отзывчивостью и чистым интерфейсом.</p>
+                <!-- Правая ёлочка -->
+                <svg class="side-tree right" viewBox="0 0 80 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="34" y="80" width="12" height="16" rx="2" fill="#78350F"/>
+                    <polygon points="40,8 14,42 66,42" fill="#059669"/>
+                    <polygon points="40,26 10,62 70,62" fill="#10B981"/>
+                    <polygon points="40,46 6,82 74,82" fill="#34D399"/>
+                    <polygon points="40,2 43,9 50,9 44,14 46,21 40,17 34,21 36,14 30,9 37,9" fill="#FBBF24"/>
+                    <circle cx="48" cy="36" r="3" fill="#38BDF8"/>
+                    <circle cx="28" cy="54" r="3.5" fill="#F43F5E"/>
+                    <circle cx="52" cy="70" r="3.5" fill="#FBBF24"/>
+                    <circle cx="25" cy="73" r="3" fill="#A855F7"/>
+                </svg>
+            </div>
 
-    <div class="buttons" id="download">
-        <a href="https://github.com/M1ZZL1/bobr-os-team/releases/tag/v1.0" class="btn-theme">
-            <svg class="flag-icon dynamic-flag"><use href="#flag-ru"/></svg>
-            <span data-i18n="btn_releases">релизы бобр ос</span>
-        </a>
-        <a href="https://github.com/M1ZZL1/bobr-os-team" class="btn-theme">
-            <svg class="flag-icon dynamic-flag"><use href="#flag-ru"/></svg>
-            <span data-i18n="btn_repo">Репозиторий проекта</span>
-        </a>
-    </div>
-</section>
+            <div class="hero-badge" data-i18n="hero_badge">❄️ Праздничный релиз bobrOS 2027.1 «Морозная Плотина»</div>
+            <h1 data-i18n="hero_title">Твоя самая быстрая и уютная Linux-система в новом году</h1>
+            <p data-i18n="hero_desc">Загрузка быстрее боя курантов, оптимизированное ядро для игр и работы, а также зимний интерфейс с нулевым потреблением лишней памяти.</p>
 
-<section class="section" id="features">
-    <h2>
-        <svg class="flag-icon dynamic-flag"><use href="#flag-ru"/></svg>
-        <span data-i18n="features_title">Почему bobrOS?</span>
-        <svg class="flag-icon dynamic-flag"><use href="#flag-ru"/></svg>
-    </h2>
-    <div class="grid">
-        <div class="card tilt-card">
-            <h3 data-i18n="f1_title">Максимальная скорость</h3>
-            <p data-i18n="f1_desc">Оптимизированные службы и минимум фоновых процессов обеспечивают мгновенный отклик даже на не самом новом железе.</p>
-        </div>
-        <div class="card tilt-card">
-            <h3 data-i18n="f2_title">Всё готово из коробки</h3>
-            <p data-i18n="f2_desc">Не нужно тратить часы на настройку после установки — базовые утилиты, драйверы и среда уже интегрированы в образ.</p>
-        </div>
-        <div class="card tilt-card">
-            <h3 data-i18n="f3_title">Надёжность и контроль</h3>
-            <p data-i18n="f3_desc">Построена на проверенной базе Linux x86_64 без принудительных обновлений и телеметрии.</p>
-        </div>
-    </div>
-</section>
+            <div class="cta-group" id="download">
+                <a href="#terminal" class="btn-primary" onclick="burstSnow()" data-i18n="btn_download">🎁 Скачать bobrOS 2027 ISO</a>
+                <a href="#features" class="btn-secondary" data-i18n="btn_more">✨ Что нового под ёлкой?</a>
+            </div>
+        </section>
 
-<section class="section" id="specs">
-    <h2 data-i18n="specs_title">Системные требования</h2>
-    <div class="specs-box">
-        <div class="spec-row"><span class="spec-label" data-i18n="s1_label">Архитектура</span><span>64-bit (x86_64)</span></div>
-        <div class="spec-row"><span class="spec-label" data-i18n="s2_label">Процессор</span><span data-i18n="s2_val">2 ядра от 2.0 ГГц и выше</span></div>
-        <div class="spec-row"><span class="spec-label" data-i18n="s3_label">Оперативная память</span><span data-i18n="s3_val">Минимум 4 ГБ (рекомендуется 8 ГБ)</span></div>
-        <div class="spec-row"><span class="spec-label" data-i18n="s4_label">Место на диске</span><span data-i18n="s4_val">От 25 ГБ свободного пространства</span></div>
-        <div class="spec-row"><span class="spec-label" data-i18n="s5_label">Размер образа</span><span>3.0 ГБ (bobrOS 64 Bit-26H1)</span></div>
-    </div>
-</section>
+        <section class="features" id="features">
+            <div class="card">
+                <span class="card-icon">🚀</span>
+                <h3 data-i18n="f1_title">Морозная скорость</h3>
+                <p data-i18n="f1_desc">Система загружается за 3.5 секунды и тратит меньше 380 МБ ОЗУ в простое — хватит ресурсов даже на салют в 4K.</p>
+            </div>
+            <div class="card">
+                <span class="card-icon">🎮</span>
+                <h3 data-i18n="f2_title">Игровой режим «Мандарин»</h3>
+                <p data-i18n="f2_desc">Свежие драйверы NVIDIA/AMD, Steam, Proton и Gamemode предустановлены из коробки без танцев с бубном.</p>
+            </div>
+            <div class="card">
+                <span class="card-icon">🛡️</span>
+                <h3 data-i18n="f3_title">Крепкая плотина</h3>
+                <p data-i18n="f3_desc">Атомарные обновления и автоматические снимки системы перед каждым изменением — ни один баг не испортит каникулы.</p>
+            </div>
+        </section>
 
-<footer>
-    <span data-i18n="footer">© 2026 bobrOS Team. Все права защищены.</span>
-</footer>
+        <section class="terminal-box" id="terminal">
+            <div class="terminal">
+                <div class="terminal-header">
+                    <span class="dot r"></span>
+                    <span class="dot y"></span>
+                    <span class="dot g"></span>
+                    <span class="terminal-title">bobr@newyear-2027:~</span>
+                </div>
+                <div class="terminal-body">
+                    <div><span class="cmd-prompt">bobr@2027:~$</span> bobr-fetch --holiday</div>
+                    <span class="cmd-out">
+                        🎄 OS: bobrOS 2027.1 (Frosty Dam) x86_64<br>
+                        ❄️ Kernel: 6.12-bobr-zen-ny<br>
+                        🎁 Packages: 942 (pacman + flatpak)<br>
+                        ⚡ Status: С Новым 2027 Годом! Система готова к чудесам.
+                    </span>
+                </div>
+            </div>
+        </section>
+    </main>
 
-<script>
-    // 1. Проверка региона пользователя
-    (function checkRegion() {
-        const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
-        const langs = (navigator.languages || [navigator.language || '']).join(',').toLowerCase();
-        const uaTz = ['europe/kyiv', 'europe/kiev', 'europe/uzhgorod', 'europe/zaporozhye', 'europe/simferopol'];
+    <footer>
+        <p data-i18n="footer_text">❄️ Сделано с теплом, бобрами и новогодним настроением • bobrOS 2027</p>
+    </footer>
 
-        const blockSite = () => {
-            document.getElementById('region-lock').style.display = 'flex';
-            document.body.style.overflow = 'hidden';
+    <script>
+        // Генерация лампочек гирлянды
+        const garland = document.getElementById('garland');
+        const bulbCount = Math.floor(window.innerWidth / 36);
+        for (let i = 0; i < bulbCount; i++) {
+            const bulb = document.createElement('div');
+            bulb.className = 'bulb';
+            garland.appendChild(bulb);
+        }
+
+        // Анимация снегопада на Canvas
+        const canvas = document.getElementById('snow-canvas');
+        const ctx = canvas.getContext('2d');
+        let width = canvas.width = window.innerWidth;
+        let height = canvas.height = window.innerHeight;
+
+        window.addEventListener('resize', () => {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+        });
+
+        const snowflakes = [];
+        function createSnow(count, burst = false) {
+            for (let i = 0; i < count; i++) {
+                snowflakes.push({
+                    x: burst ? width / 2 + (Math.random() - 0.5) * 200 : Math.random() * width,
+                    y: burst ? height * 0.35 : Math.random() * height,
+                    r: Math.random() * 3.2 + 1.2,
+                    vx: burst ? (Math.random() - 0.5) * 7 : (Math.random() - 0.5) * 0.8,
+                    vy: burst ? (Math.random() - 0.8) * 6 : Math.random() * 1.6 + 0.6,
+                    alpha: Math.random() * 0.6 + 0.35,
+                    burst: burst
+                });
+            }
+        }
+        createSnow(110);
+
+        function burstSnow() {
+            createSnow(45, true);
+        }
+
+        function drawSnow() {
+            ctx.clearRect(0, 0, width, height);
+            for (let i = snowflakes.length - 1; i >= 0; i--) {
+                const s = snowflakes[i];
+                ctx.beginPath();
+                ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(240, 249, 255, ${s.alpha})`;
+                ctx.fill();
+
+                s.x += s.vx + Math.sin(s.y * 0.015) * 0.35;
+                s.y += s.vy;
+
+                if (s.burst) {
+                    s.vy += 0.12;
+                    s.alpha -= 0.008;
+                    if (s.alpha <= 0) {
+                        snowflakes.splice(i, 1);
+                        continue;
+                    }
+                } else {
+                    if (s.y > height) { s.y = -5; s.x = Math.random() * width; }
+                    if (s.x > width) s.x = 0;
+                    if (s.x < 0) s.x = width;
+                }
+            }
+            requestAnimationFrame(drawSnow);
+        }
+        drawSnow();
+
+        // Мультиязычность
+        const i18n = {
+            ru: {
+                nav_features: "Подарки",
+                nav_terminal: "Терминал",
+                nav_download: "Скачать ISO",
+                hero_badge: "❄️ Праздничный релиз bobrOS 2027.1 «Морозная Плотина»",
+                hero_title: "Твоя самая быстрая и уютная Linux-система в новом году",
+                hero_desc: "Загрузка быстрее боя курантов, оптимизированное ядро для игр и работы, а также зимний интерфейс с нулевым потреблением лишней памяти.",
+                btn_download: "🎁 Скачать bobrOS 2027 ISO",
+                btn_more: "✨ Что нового под ёлкой?",
+                f1_title: "Морозная скорость",
+                f1_desc: "Система загружается за 3.5 секунды и тратит меньше 380 МБ ОЗУ в простое — хватит ресурсов даже на салют в 4K.",
+                f2_title: "Игровой режим «Мандарин»",
+                f2_desc: "Свежие драйверы NVIDIA/AMD, Steam, Proton и Gamemode предустановлены из коробки без танцев с бубном.",
+                f3_title: "Крепкая плотина",
+                f3_desc: "Атомарные обновления и автоматические снимки системы перед каждым изменением — ни один баг не испортит каникулы.",
+                footer_text: "❄️ Сделано с теплом, бобрами и новогодним настроением • bobrOS 2027"
+            },
+            kz: {
+                nav_features: "Сыйлықтар",
+                nav_terminal: "Терминал",
+                nav_download: "ISO жүктеу",
+                hero_badge: "❄️ Мерекелік шығарылым bobrOS 2027.1 «Аязды Бөгет»",
+                hero_title: "Жаңа жылдағы ең жылдам әрі жайлы Linux жүйесі",
+                hero_desc: "Курант соққысынан да жылдам жүктелу, ойындар мен жұмысқа арналған оңтайландырылған ядро және қысқы интерфейс.",
+                btn_download: "🎁 bobrOS 2027 ISO жүктеу",
+                btn_more: "✨ Шырша астында не бар?",
+                f1_title: "Аязды жылдамдық",
+                f1_desc: "Жүйе 3.5 секундта жүктеледі және бос тұрғанда 380 МБ-тан аз ЖЖҚ жұмсайды.",
+                f2_title: "«Мандарин» ойын режимі",
+                f2_desc: "Жаңа NVIDIA/AMD драйверлері, Steam және Proton қораптан бірден орнатылған.",
+                f3_title: "Берік бөгет",
+                f3_desc: "Атомдық жаңартулар мен жүйенің автоматты көшірмелері демалысыңызды қорғайды.",
+                footer_text: "❄️ Жылулықпен, құндыздармен және жаңа жылдық көңіл-күймен жасалған • bobrOS 2027"
+            },
+            by: {
+                nav_features: "Падарункі",
+                nav_terminal: "Тэрмінал",
+                nav_download: "Спампаваць ISO",
+                hero_badge: "❄️ Святочны рэліз bobrOS 2027.1 «Марозная Плаціна»",
+                hero_title: "Твая самая хуткая і ўтульная Linux-сістэма ў новым годзе",
+                hero_desc: "Загрузка хутчэй за бой курантаў, аптымізаванае ядро для гульняў і працы, а таксама зімовы інтэрфейс.",
+                btn_download: "🎁 Спампаваць bobrOS 2027 ISO",
+                btn_more: "✨ Што новага пад ялінкай?",
+                f1_title: "Марозная хуткасць",
+                f1_desc: "Сістэма загружаецца за 3.5 секунды і выдаткоўвае менш за 380 МБ АЗП у прастоі.",
+                f2_title: "Гульнявы рэжым «Мандарын»",
+                f2_desc: "Свежыя драйверы NVIDIA/AMD, Steam і Proton прадусталяваны з скрынкі.",
+                f3_title: "Моцная плаціна",
+                f3_desc: "Атамарныя абнаўленні і аўтаматычныя здымкі сістэмы перад кожнай зменай.",
+                footer_text: "❄️ Зроблена з цяплом, бабрамі і навагоднім настроем • bobrOS 2027"
+            },
+            en: {
+                nav_features: "Gifts",
+                nav_terminal: "Terminal",
+                nav_download: "Download ISO",
+                hero_badge: "❄️ Holiday Release bobrOS 2027.1 «Frosty Dam»",
+                hero_title: "Your fastest and coziest Linux system for the New Year",
+                hero_desc: "Boots faster than midnight chimes, with a tuned kernel for gaming and work, plus a festive winter UI.",
+                btn_download: "🎁 Download bobrOS 2027 ISO",
+                btn_more: "✨ What's under the tree?",
+                f1_title: "Frosty Speed",
+                f1_desc: "Boots in 3.5 seconds and uses under 380 MB of RAM at idle — plenty of power left for 4K fireworks.",
+                f2_title: "«Mandarin» Gaming Mode",
+                f2_desc: "Latest NVIDIA/AMD drivers, Steam, Proton, and Gamemode preinstalled out of the box.",
+                f3_title: "Solid Dam",
+                f3_desc: "Atomic updates and automatic system snapshots ensure no bug ruins your holidays.",
+                footer_text: "❄️ Made with warmth, beavers, and holiday spirit • bobrOS 2027"
+            }
         };
 
-        if (uaTz.includes(tz.toLowerCase()) || langs.includes('uk-ua') || langs.startsWith('uk')) {
-            blockSite();
-            return;
-        }
-
-        fetch('https://ipapi.co/json/')
-            .then(r => r.json())
-            .then(data => {
-                if (data && data.country_code === 'UA') {
-                    blockSite();
-                }
-            })
-            .catch(() => {});
-    })();
-
-    // 2. Переводы и изолированные темы
-    const i18n = {
-        ru: {
-            flag: '#flag-ru',
-            themeClass: '',
-            colors: ['#ffffff', '#0039a6', '#d52b1e', '#f78166'],
-            nav_features: 'Особенности',
-            nav_specs: 'Требования',
-            nav_download: 'Скачать',
-            badge: 'РОССИЙСКАЯ НОРМАЛЬНАЯ СИСТЕМА',
-            hero_title: 'Операционная система, созданная для скорости и работы',
-            hero_desc: 'bobrOS — кастомный дистрибутив без лишнего мусора, с предустановленными инструментами разработки, высокой отзывчивостью и чистым интерфейсом.',
-            btn_releases: 'релизы бобр ос',
-            btn_repo: 'Репозиторий проекта',
-            features_title: 'Почему bobrOS?',
-            f1_title: 'Максимальная скорость',
-            f1_desc: 'Оптимизированные службы и минимум фоновых процессов обеспечивают мгновенный отклик даже на не самом новом железе.',
-            f2_title: 'Всё готово из коробки',
-            f2_desc: 'Не нужно тратить часы на настройку после установки — базовые утилиты, драйверы и среда уже интегрированы в образ.',
-            f3_title: 'Надёжность и контроль',
-            f3_desc: 'Построена на проверенной базе Linux x86_64 без принудительных обновлений и телеметрии.',
-            specs_title: 'Системные требования',
-            s1_label: 'Архитектура',
-            s2_label: 'Процессор',
-            s2_val: '2 ядра от 2.0 ГГц и выше',
-            s3_label: 'Оперативная память',
-            s3_val: 'Минимум 4 ГБ (рекомендуется 8 ГБ)',
-            s4_label: 'Место на диске',
-            s4_val: 'От 25 ГБ свободного пространства',
-            s5_label: 'Размер образа',
-            footer: '© 2026 bobrOS Team. Все права защищены.'
-        },
-        kz: {
-            flag: '#flag-kz',
-            themeClass: 'theme-kz',
-            colors: ['#00afca', '#fec50c', '#008ca3', '#ffffff'],
-            nav_features: 'Ерекшеліктері',
-            nav_specs: 'Талаптар',
-            nav_download: 'Жүктеу',
-            badge: 'РЕСЕЙЛІК ҚАЛЫПТЫ ЖҮЙЕ',
-            hero_title: 'Жылдамдық пен жұмысқа арналған операциялық жүйе',
-            hero_desc: 'bobrOS — артық қоқыссыз, әзірлеу құралдары алдын ала орнатылған, жоғары жылдамдықты және таза интерфейсі бар кастомды дистрибутив.',
-            btn_releases: 'bobrOS релиздері',
-            btn_repo: 'Жоба репозиторийі',
-            features_title: 'Неліктен bobrOS?',
-            f1_title: 'Максималды жылдамдық',
-            f1_desc: 'Оңтайландырылған қызметтер мен ең аз фондық процестер тіпті ескі құрылғыларда да лезде жауап беруді қамтамасыз етеді.',
-            f2_title: 'Бәрі бірден дайын',
-            f2_desc: 'Орнатудан кейін баптауға сағаттап уақыт жұмсаудың қажеті жоқ — негізгі утилиталар мен драйверлер жүйеге енгізілген.',
-            f3_title: 'Сенімділік пен бақылау',
-            f3_desc: 'Мәжбүрлі жаңартуларсыз және телеметриясыз тексерілген Linux x86_64 базасында құрылған.',
-            specs_title: 'Жүйелік талаптар',
-            s1_label: 'Архитектура',
-            s2_label: 'Процессор',
-            s2_val: '2.0 ГГц және одан жоғары 2 ядро',
-            s3_label: 'Жедел жады',
-            s3_val: 'Кемінде 4 ГБ (8 ГБ ұсынылады)',
-            s4_label: 'Дискідегі орын',
-            s4_val: '25 ГБ бастап бос орын',
-            s5_label: 'Образ өлшемі',
-            footer: '© 2026 bobrOS Team. Барлық құқықтар қорғалған.'
-        },
-        en: {
-            flag: '#flag-en',
-            themeClass: 'theme-en',
-            colors: ['#00247d', '#cf142b', '#ffffff', '#4da6ff'],
-            nav_features: 'Features',
-            nav_specs: 'Requirements',
-            nav_download: 'Download',
-            badge: 'RUSSIAN NORMAL SYSTEM',
-            hero_title: 'An operating system built for speed and productivity',
-            hero_desc: 'bobrOS is a bloat-free custom Linux distribution with pre-installed developer tools, instant responsiveness, and a clean interface.',
-            btn_releases: 'bobrOS Releases',
-            btn_repo: 'Project Repository',
-            features_title: 'Why bobrOS?',
-            f1_title: 'Maximum Speed',
-            f1_desc: 'Optimized services and minimal background processes ensure instant response even on older hardware.',
-            f2_title: 'Ready Out of the Box',
-            f2_desc: 'No need to spend hours configuring after installation — core utilities, drivers, and environment are pre-integrated.',
-            f3_title: 'Reliability & Control',
-            f3_desc: 'Built on a proven Linux x86_64 foundation with zero forced updates and zero telemetry.',
-            specs_title: 'System Requirements',
-            s1_label: 'Architecture',
-            s2_label: 'Processor',
-            s2_val: 'Dual-core 2.0 GHz or higher',
-            s3_label: 'Memory (RAM)',
-            s3_val: 'Minimum 4 GB (8 GB recommended)',
-            s4_label: 'Storage',
-            s4_val: 'At least 25 GB of free space',
-            s5_label: 'Image Size',
-            footer: '© 2026 bobrOS Team. All rights reserved.'
-        },
-        by: {
-            flag: '#flag-by',
-            themeClass: 'theme-by',
-            colors: ['#d22730', '#009739', '#ffffff', '#ff6b6b'],
-            nav_features: 'Асаблівасці',
-            nav_specs: 'Патрабаванні',
-            nav_download: 'Спампаваць',
-            badge: 'РАСІЙСКАЯ НАРМАЛЬНАЯ СІСТЭМА',
-            hero_title: 'Аперацыйная сістэма, створаная для хуткасці і працы',
-            hero_desc: 'bobrOS — кастомны дыстрыбутыў без лішняга смецця, з прадусталяванымі інструментамі распрацоўкі, высокай хуткасцю водгуку і чыстым інтэрфейсам.',
-            btn_releases: 'Рэлізы bobrOS',
-            btn_repo: 'Рэпазіторый праекта',
-            features_title: 'Чаму bobrOS?',
-            f1_title: 'Максімальная хуткасць',
-            f1_desc: 'Аптымізаваныя службы і мінімум фонавых працэсаў забяспечваюць імгненны водгук нават на не самым новым жалезе.',
-            f2_title: 'Усё гатова з скрынкі',
-            f2_desc: 'Не трэба марнаваць гадзіны на наладу пасля ўстаноўкі — базавыя ўтыліты, драйверы і асяроддзе ўжо інтэграваныя ў вобраз.',
-            f3_title: 'Надзейнасць і кантроль',
-            f3_desc: 'Пабудавана на праверанай базе Linux x86_64 без прымусовых абнаўленняў і тэлеметрыі.',
-            specs_title: 'Сістэмныя патрабаванні',
-            s1_label: 'Архітэктура',
-            s2_label: 'Працэсар',
-            s2_val: '2 ядры ад 2.0 ГГц і вышэй',
-            s3_label: 'Аператыўная памяць',
-            s3_val: 'Мінімум 4 ГБ (рэкамендуецца 8 ГБ)',
-            s4_label: 'Месца на дыску',
-            s4_val: 'Ад 25 ГБ вольнай прасторы',
-            s5_label: 'Памер вобраза',
-            footer: '© 2026 bobrOS Team. Усе правы абаронены.'
-        }
-    };
-
-    let currentColors = i18n.ru.colors;
-
-    function setLang(lang) {
-        const data = i18n[lang];
-        if (!data) return;
-
-        document.body.className = data.themeClass;
-        document.documentElement.lang = lang;
-        currentColors = data.colors;
-
-        document.querySelectorAll('.lang-btn').forEach(btn => {
-            btn.classList.toggle('active', btn.dataset.lang === lang);
-        });
-
-        document.querySelectorAll('.dynamic-flag use').forEach(useEl => {
-            useEl.setAttribute('href', data.flag);
-        });
-
-        document.querySelectorAll('[data-i18n]').forEach(el => {
-            const key = el.getAttribute('data-i18n');
-            if (data[key]) el.textContent = data[key];
-        });
-
-        particles.forEach(p => {
-            p.color = currentColors[Math.floor(Math.random() * currentColors.length)];
-        });
-    }
-
-    // 3. Анимация частиц на фоне
-    const canvas = document.getElementById('xeon-canvas');
-    const ctx = canvas.getContext('2d');
-    let width, height;
-
-    function resize() {
-        width = canvas.width = window.innerWidth;
-        height = canvas.height = window.innerHeight;
-    }
-    window.addEventListener('resize', resize);
-    resize();
-
-    const mouse = { x: -1000, y: -1000 };
-    window.addEventListener('mousemove', (e) => {
-        mouse.x = e.clientX;
-        mouse.y = e.clientY;
-    });
-
-    const particles = [];
-    const booms = [];
-
-    for (let i = 0; i < 160; i++) {
-        particles.push({
-            x: Math.random() * width,
-            y: Math.random() * height,
-            vx: (Math.random() - 0.5) * 2.2,
-            vy: (Math.random() - 0.5) * 2.2,
-            size: Math.random() * 2.5 + 1.2,
-            color: currentColors[Math.floor(Math.random() * currentColors.length)]
-        });
-    }
-
-    function spawnBoom(x, y) {
-        for (let i = 0; i < 40; i++) {
-            const angle = Math.random() * Math.PI * 2;
-            const speed = Math.random() * 9 + 2;
-            booms.push({
-                x: x,
-                y: y,
-                vx: Math.cos(angle) * speed,
-                vy: Math.sin(angle) * speed,
-                alpha: 1,
-                size: Math.random() * 5 + 3,
-                color: currentColors[Math.floor(Math.random() * currentColors.length)]
+        function setLang(lang, btn) {
+            document.body.className = lang === 'ru' ? '' : `theme-${lang}`;
+            document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (i18n[lang][key]) el.textContent = i18n[lang][key];
             });
         }
-    }
-
-    window.addEventListener('click', (e) => {
-        spawnBoom(e.clientX, e.clientY);
-    });
-
-    function animate() {
-        ctx.clearRect(0, 0, width, height);
-
-        for (let i = 0; i < particles.length; i++) {
-            const p = particles[i];
-            p.x += p.vx;
-            p.y += p.vy;
-
-            const dxm = mouse.x - p.x;
-            const dym = mouse.y - p.y;
-            const distM = Math.hypot(dxm, dym);
-            if (distM < 150) {
-                p.x -= dxm * 0.03;
-                p.y -= dym * 0.03;
-            }
-
-            if (p.x < 0 || p.x > width) p.vx *= -1;
-            if (p.y < 0 || p.y > height) p.vy *= -1;
-
-            ctx.beginPath();
-            ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
-            ctx.fillStyle = p.color;
-            ctx.fill();
-
-            for (let j = i + 1; j < particles.length; j++) {
-                const p2 = particles[j];
-                const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
-                if (dist < 115) {
-                    ctx.beginPath();
-                    ctx.strokeStyle = `rgba(255, 255, 255, ${(1 - dist / 115) * 0.25})`;
-                    ctx.lineWidth = 0.7;
-                    ctx.moveTo(p.x, p.y);
-                    ctx.lineTo(p2.x, p2.y);
-                    ctx.stroke();
-                }
-            }
-        }
-
-        for (let i = booms.length - 1; i >= 0; i--) {
-            const b = booms[i];
-            b.x += b.vx;
-            b.y += b.vy;
-            b.vy += 0.2;
-            b.alpha -= 0.02;
-
-            if (b.alpha <= 0) {
-                booms.splice(i, 1);
-                continue;
-            }
-
-            ctx.save();
-            ctx.globalAlpha = b.alpha;
-            ctx.beginPath();
-            ctx.arc(b.x, b.y, b.size, 0, Math.PI * 2);
-            ctx.fillStyle = b.color;
-            ctx.fill();
-            ctx.restore();
-        }
-
-        requestAnimationFrame(animate);
-    }
-    animate();
-
-    // 4. 3D-наклон карточек
-    document.querySelectorAll('.tilt-card').forEach(card => {
-        card.addEventListener('mousemove', (e) => {
-            const rect = card.getBoundingClientRect();
-            const x = e.clientX - rect.left;
-            const y = e.clientY - rect.top;
-            const rotateX = ((y - rect.height / 2) / (rect.height / 2)) * -10;
-            const rotateY = ((x - rect.width / 2) / (rect.width / 2)) * 10;
-            card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.03)`;
-        });
-        card.addEventListener('mouseleave', () => {
-            card.style.transform = 'rotateX(0deg) rotateY(0deg) scale(1)';
-        });
-    });
-</script>
-
+    </script>
 </body>
 </html>
